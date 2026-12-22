@@ -1,0 +1,979 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>花生影院_在线观影资源推荐_花生影院高清电影与剧集</title>
+<meta name="description" content="花生影院是面向影迷的在线观影资源推荐平台，整理高分电影、热播剧集、纪录片与动画片单，提供花生影院筛选、点评与每日更新资讯。">
+<meta name="keywords" content="花生影院,在线观影资源,花生影院高清电影,花生影院剧集推荐,观影平台">
+<meta property="og:title" content="花生影院_在线观影资源推荐_花生影院高清电影与剧集">
+<meta property="og:description" content="花生影院为影迷整理高分电影、热播剧集与纪录片片单，支持分类筛选、口碑点评与每日更新资讯。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6fed;
+  --brand-dark:#1c4bc4;
+  --brand-soft:#e8effe;
+  --accent:#f2683a;
+  --accent-soft:#fdeee7;
+  --ink:#1a2233;
+  --ink-2:#4a5568;
+  --ink-3:#7b8699;
+  --line:#dde3ee;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(26,34,51,.08);
+  --shadow-lg:0 18px 48px rgba(26,34,51,.14);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(1180px,100% - 2.5rem);margin-inline:auto;}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.85rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.25rem;font-weight:800;letter-spacing:.02em;color:var(--ink);
+  text-decoration:none;white-space:nowrap;
+}
+.logo:hover{text-decoration:none;}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(47,111,237,.35);
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.25rem;flex-wrap:wrap;}
+.nav a{
+  padding:.45rem .75rem;border-radius:999px;font-size:.92rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+  text-decoration:none;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none;}
+.nav a[aria-current="true"],.nav a.active{background:var(--brand);color:#fff;}
+.nav-toggle{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.4rem .6rem;font-size:1rem;cursor:pointer;color:var(--ink);
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#eef3ff 0%,#f6f8fc 45%,#fdeee7 100%);
+  padding:clamp(2.5rem,6vw,5rem) 0 clamp(2rem,5vw,4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;max-width:620px;max-height:620px;
+  background:radial-gradient(circle at 50% 50%,rgba(47,111,237,.14),transparent 65%);
+  pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center;position:relative;z-index:1;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;border:1px solid var(--line);color:var(--brand-dark);
+  font-size:.8rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+  padding:.35rem .75rem;border-radius:999px;margin-bottom:1rem;
+}
+.eyebrow .dot{width:.5rem;height:.5rem;border-radius:50%;background:var(--accent);}
+h1{
+  font-size:clamp(1.85rem,4.4vw,3rem);line-height:1.25;margin:0 0 1rem;letter-spacing:-.01em;
+}
+h1 .hl{color:var(--brand);}
+.hero p{color:var(--ink-2);font-size:clamp(.95rem,1.5vw,1.05rem);max-width:52ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.6rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.7rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .2s,background .2s,color .2s;
+  text-decoration:none;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,111,237,.28);}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none;color:#fff;}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-2px);text-decoration:none;}
+.hero-stats{display:flex;gap:1.8rem;margin-top:2rem;flex-wrap:wrap;}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2;}
+.hero-stats div span{font-size:.82rem;color:var(--ink-3);}
+.hero-visual{position:relative;}
+.hero-visual figure{margin:0;border-radius:24px;overflow:hidden;box-shadow:var(--shadow-lg);}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;width:100%;transition:transform .6s ease;}
+.hero-visual figure:hover img{transform:scale(1.04);}
+.hero-badge{
+  position:absolute;bottom:-1rem;left:-.5rem;background:#fff;border-radius:14px;
+  padding:.7rem 1rem;box-shadow:var(--shadow);display:flex;align-items:center;gap:.6rem;
+  font-size:.85rem;font-weight:700;
+}
+.hero-badge .ping{width:.6rem;height:.6rem;border-radius:50%;background:#1fbf75;box-shadow:0 0 0 4px rgba(31,191,117,.18);}
+
+/* Section basics */
+section{padding:clamp(2.5rem,5vw,4.5rem) 0;}
+.section-head{margin-bottom:2rem;max-width:64ch;}
+.section-head .kicker{
+  color:var(--accent);font-weight:800;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;
+  display:block;margin-bottom:.4rem;
+}
+h2{font-size:clamp(1.5rem,3vw,2.1rem);margin:0 0 .6rem;letter-spacing:-.01em;}
+h3{font-size:1.12rem;margin:0 0 .5rem;}
+.section-head p{margin:0;color:var(--ink-2);}
+
+/* Filter bar */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;margin-bottom:1.6rem;
+}
+.search-box{position:relative;flex:1 1 260px;min-width:220px;}
+.search-box input{
+  width:100%;padding:.7rem 2.6rem .7rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;color:var(--ink);transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(47,111,237,.14);}
+.search-box .ico{position:absolute;right:.95rem;top:50%;transform:translateY(-50%);color:var(--ink-3);font-size:.95rem;}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  padding:.45rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.88rem;color:var(--ink-2);cursor:pointer;transition:.2s;font-weight:600;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.empty-tip{
+  display:none;padding:2rem;text-align:center;color:var(--ink-3);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+.empty-tip.show{display:block;}
+
+/* Card grid */
+.grid{
+  display:grid;gap:1.4rem;
+  grid-template-columns:repeat(auto-fill,minmax(260px,1fr));
+}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:rgba(47,111,237,.35);}
+.card-media{position:relative;overflow:hidden;background:var(--brand-soft);}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease;}
+.card:hover .card-media img{transform:scale(1.06);}
+.tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(26,34,51,.78);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.22rem .6rem;border-radius:999px;letter-spacing:.04em;
+}
+.score{
+  position:absolute;top:.7rem;right:.7rem;background:var(--accent);color:#fff;
+  font-size:.78rem;font-weight:800;padding:.22rem .55rem;border-radius:8px;
+}
+.card-body{padding:1rem 1.05rem 1.05rem;display:flex;flex-direction:column;gap:.45rem;flex:1;}
+.card-body h3{margin:0;font-size:1.05rem;}
+.card-body p{margin:0;font-size:.88rem;color:var(--ink-2);line-height:1.65;}
+.card-meta{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.1rem;}
+.meta-pill{
+  font-size:.74rem;color:var(--ink-2);background:var(--bg);border:1px solid var(--line);
+  padding:.15rem .5rem;border-radius:6px;
+}
+.card-foot{
+  margin-top:auto;padding-top:.7rem;display:flex;align-items:center;gap:.6rem;border-top:1px solid var(--line);
+}
+.like-btn,.fav-btn{
+  display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.28rem .7rem;font-size:.82rem;cursor:pointer;color:var(--ink-2);
+  transition:.2s;font-weight:600;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent);}
+.like-btn[data-liked="true"]{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);}
+.fav-btn:hover{border-color:var(--brand);color:var(--brand);}
+.fav-btn[data-active="true"]{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);}
+
+/* Feature strip */
+.feature-grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  transition:box-shadow .25s,transform .25s;
+}
+.feature:hover{box-shadow:var(--shadow);transform:translateY(-3px);}
+.feature .ico-circle{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-size:1.2rem;margin-bottom:.8rem;font-weight:800;
+}
+.feature p{color:var(--ink-2);font-size:.92rem;margin:0;}
+
+/* Split content */
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.split figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);}
+.split img{aspect-ratio:5/4;object-fit:cover;width:100%;}
+.split h2{margin-top:0;}
+.split ul{padding-left:1.15rem;color:var(--ink-2);}
+.split li{margin-bottom:.55rem;}
+.quote-box{
+  border-left:4px solid var(--brand);background:#fff;border-radius:0 14px 14px 0;
+  padding:1rem 1.2rem;margin-top:1.2rem;color:var(--ink-2);font-size:.93rem;box-shadow:var(--shadow);
+}
+
+/* News timeline */
+.timeline{display:grid;gap:1rem;}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.3rem;
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;
+  transition:border-color .2s,box-shadow .2s;
+}
+.news-item:hover{border-color:rgba(47,111,237,.4);box-shadow:var(--shadow);}
+.news-date{
+  font-size:.78rem;font-weight:800;color:var(--brand-dark);background:var(--brand-soft);
+  padding:.35rem .6rem;border-radius:8px;white-space:nowrap;text-align:center;
+}
+.news-item h3{font-size:1rem;margin:0 0 .3rem;}
+.news-item p{margin:0;font-size:.88rem;color:var(--ink-2);}
+
+/* FAQ */
+.faq-list{display:grid;gap:.75rem;max-width:900px;}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 0;overflow:hidden;
+  transition:border-color .2s,box-shadow .2s;
+}
+details[open]{border-color:rgba(47,111,237,.4);box-shadow:var(--shadow);}
+summary{
+  cursor:pointer;list-style:none;padding:.9rem 1.15rem;font-weight:700;font-size:.98rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+summary::-webkit-details-marker{display:none;}
+summary::after{content:"+";font-size:1.25rem;color:var(--brand);line-height:1;transition:transform .2s;}
+details[open] summary::after{content:"–";}
+details p{margin:0 1.15rem 1rem;color:var(--ink-2);font-size:.92rem;}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,#1c4bc4,#2f6fed 60%,#4b86f5);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  display:flex;flex-wrap:wrap;gap:1.5rem;align-items:center;justify-content:space-between;
+  box-shadow:var(--shadow-lg);
+}
+.cta h2{color:#fff;margin:0 0 .5rem;}
+.cta p{color:rgba(255,255,255,.86);margin:0;max-width:48ch;font-size:.95rem;}
+.cta .btn-ghost{background:#fff;color:var(--brand-dark);border-color:#fff;}
+.cta .btn-ghost:hover{background:#eaf0ff;color:var(--brand-dark);}
+
+/* Footer */
+.site-footer{background:#131b2c;color:#c3cbdb;padding:clamp(2rem,4vw,3rem) 0 1.5rem;margin-top:clamp(2rem,5vw,4rem);}
+.footer-grid{display:grid;gap:1.8rem;grid-template-columns:1.4fr 1fr 1fr 1fr;}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .7rem;}
+.site-footer p{font-size:.87rem;line-height:1.75;margin:0;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer li{margin-bottom:.4rem;}
+.site-footer a{color:#c3cbdb;font-size:.87rem;}
+.site-footer a:hover{color:#fff;}
+.footer-logo{display:flex;align-items:center;gap:.55rem;color:#fff;font-weight:800;font-size:1.1rem;margin-bottom:.7rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#8d97ab;
+}
+
+/* Floating */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;z-index:70;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow-lg);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-dark);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);z-index:90;
+  background:#131b2c;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.86rem;
+  opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Modal */
+.modal{
+  position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;
+  background:rgba(19,27,44,.55);padding:1.2rem;
+}
+.modal.show{display:flex;}
+.modal-card{
+  background:#fff;border-radius:20px;width:min(520px,100%);padding:1.6rem;box-shadow:var(--shadow-lg);
+  animation:pop .22s ease;
+}
+@keyframes pop{from{transform:scale(.96);opacity:0}to{transform:scale(1);opacity:1}}
+.modal-card h3{margin-top:0;}
+.modal-card p{font-size:.92rem;color:var(--ink-2);}
+.modal-card input,.modal-card textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-size:.92rem;
+  font-family:inherit;margin-bottom:.8rem;color:var(--ink);
+}
+.modal-card input:focus,.modal-card textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(47,111,237,.12);}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .hero-visual{order:-1;}
+  .split{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .hero-stats{gap:1.2rem;}
+}
+@media (max-width:768px){
+  .wrap{width:min(1180px,100% - 1.6rem);}
+  .nav-toggle{display:inline-flex;}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 1.2rem 1rem;flex-direction:column;align-items:stretch;gap:.2rem;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.6rem .8rem;border-radius:10px;}
+  .header-inner{position:relative;}
+  .grid{grid-template-columns:1fr;}
+  .news-item{grid-template-columns:1fr;}
+  .news-date{justify-self:start;}
+  .hero-badge{left:.4rem;bottom:-.8rem;}
+  .cta{flex-direction:column;align-items:flex-start;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-stats{flex-direction:column;gap:.8rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="花生影院 首页">
+      <span class="logo-mark" aria-hidden="true">花</span>花生影院
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰  menu</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#films" class="nav-link">片单推荐</a>
+      <a href="#features" class="nav-link">平台特色</a>
+      <a href="#guide" class="nav-link">观影指南</a>
+      <a href="#news" class="nav-link">影讯速递</a>
+      <a href="#faq" class="nav-link">常见问题</a>
+      <a href="#join" class="nav-link">加入我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="dot" aria-hidden="true"></span>2026 年 12 月 3 日 · 每日更新</span>
+        <h1>花生影院：为影迷整理<span class="hl">在线观影资源</span>与高清片单</h1>
+        <p>花生影院是一个专注影视内容整理与口碑点评的观影资讯平台。我们把分散的影片信息、评分走势、类型标签与观众讨论聚合到同一处，帮助你在几分钟内找到适合自己的那一部。不论是院线新片、剧集连载，还是纪录片与动画作品，花生影院都提供清晰可查的片单与观前参考。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#films">浏览今日片单</a>
+          <a class="btn btn-ghost" href="#guide">查看观影指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1,860+</strong><span>已归档影片条目</span></div>
+          <div><strong>92%</strong><span>片单信息完整度</span></div>
+          <div><strong>24 小时</strong><span>热榜更新频率</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=80" alt="花生影院观影专题中的影院银幕与观众席场景" width="1200" height="900" loading="eager" decoding="async">
+        </figure>
+        <div class="hero-badge"><span class="ping" aria-hidden="true"></span>今日热榜已同步</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Films / filter -->
+  <section id="films">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Curated Picks</span>
+        <h2>花生影院精选片单：按类型与口碑快速筛选</h2>
+        <p>下面这些条目来自花生影院的编辑整理与观众口碑汇总。你可以用关键词搜索片名或简介，也可以点击类型标签筛选。每张卡片都附有评分、年份与适合观看的场景提示，方便你快速判断。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label class="sr-only" for="filmSearch">搜索片名或简介</label>
+          <input id="filmSearch" type="search" placeholder="搜索片名、简介或类型，例如：悬疑 / 纪录片" autocomplete="off">
+          <span class="ico" aria-hidden="true">🔍</span>
+        </div>
+        <div class="chips" id="chipGroup" role="group" aria-label="类型筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="电影" aria-pressed="false">电影</button>
+          <button class="chip" data-filter="剧集" aria-pressed="false">剧集</button>
+          <button class="chip" data-filter="纪录片" aria-pressed="false">纪录片</button>
+          <button class="chip" data-filter="动画" aria-pressed="false">动画</button>
+        </div>
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有找到匹配的条目。试试更短的关键词，或点击「全部」重新查看花生影院的完整片单。</p>
+
+      <div class="grid" id="filmGrid">
+
+        <article class="card" data-type="电影" data-keywords="深海回响 悬疑 电影 探险 夜间">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=80" alt="花生影院悬疑电影《深海回响》的夜幕影像" width="800" height="500" loading="lazy" decoding="async">
+            <span class="tag">电影</span><span class="score">8.7</span>
+          </div>
+          <div class="card-body">
+            <h3>深海回响</h3>
+            <p>一支科考队在深海声呐中捕捉到无法解释的循环信号。叙事节奏克制，线索回收干净，适合喜欢推理的观众。</p>
+            <div class="card-meta"><span class="meta-pill">2026</span><span class="meta-pill">悬疑</span><span class="meta-pill">118 分钟</span></div>
+            <div class="card-foot">
+              <button class="like-btn" data-count="214" data-liked="false">♡ 点赞 <span>214</span></button>
+              <button class="fav-btn" data-active="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="剧集" data-keywords="长街灯火 剧集 都市 家庭 连载">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80" alt="花生影院都市剧集《长街灯火》的城市夜景画面" width="800" height="500" loading="lazy" decoding="async">
+            <span class="tag">剧集</span><span class="score">8.4</span>
+          </div>
+          <div class="card-body">
+            <h3>长街灯火</h3>
+            <p>以一条老街的十年变迁为线索，串联五个普通家庭的选择与坚持。生活细节真实，适合每周追更。</p>
+            <div class="card-meta"><span class="meta-pill">2026</span><span class="meta-pill">都市</span><span class="meta-pill">全 24 集</span></div>
+            <div class="card-foot">
+              <button class="like-btn" data-count="176" data-liked="false">♡ 点赞 <span>176</span></button>
+              <button class="fav-btn" data-active="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="纪录片" data-keywords="山脊之上 纪录片 自然 高原 生态">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80" alt="花生影院自然纪录片《山脊之上》的高原雪山远景" width="800" height="500" loading="lazy" decoding="async">
+            <span class="tag">纪录片</span><span class="score">9.1</span>
+          </div>
+          <div class="card-body">
+            <h3>山脊之上</h3>
+            <p>跟拍高原生态巡护队一整年，记录雪线与牧道的变化。影像扎实，解说克制，是花生影院口碑最高的一类条目。</p>
+            <div class="card-meta"><span class="meta-pill">2025</span><span class="meta-pill">自然</span><span class="meta-pill">6 集</span></div>
+            <div class="card-foot">
+              <button class="like-btn" data-count="301" data-liked="false">♡ 点赞 <span>301</span></button>
+              <button class="fav-btn" data-active="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="动画" data-keywords="星尘邮局 动画 治愈 奇幻 亲子">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=80" alt="花生影院动画片《星尘邮局》的舞台灯光与夜空概念图" width="800" height="500" loading="lazy" decoding="async">
+            <span class="tag">动画</span><span class="score">8.6</span>
+          </div>
+          <div class="card-body">
+            <h3>星尘邮局</h3>
+            <p>一家只在夜里营业的邮局，把寄不出去的信送到正确的人手里。画风温柔，节奏轻盈，适合亲子共同观看。</p>
+            <div class="card-meta"><span class="meta-pill">2026</span><span class="meta-pill">治愈</span><span class="meta-pill">96 分钟</span></div>
+            <div class="card-foot">
+              <button class="like-btn" data-count="248" data-liked="false">♡ 点赞 <span>248</span></button>
+              <button class="fav-btn" data-active="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="电影" data-keywords="第七码头 电影 犯罪 港片 动作">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=80" alt="花生影院犯罪动作片《第七码头》的港口工业场景" width="800" height="500" loading="lazy" decoding="async">
+            <span class="tag">电影</span><span class="score">8.2</span>
+          </div>
+          <div class="card-body">
+            <h3>第七码头</h3>
+            <p>三个互不相识的夜班工人被同一笔不明的货物卷进漩涡。调度紧凑，动作场面克制有力。</p>
+            <div class="card-meta"><span class="meta-pill">2025</span><span class="meta-pill">犯罪</span><span class="meta-pill">124 分钟</span></div>
+            <div class="card-foot">
+              <button class="like-btn" data-count="153" data-liked="false">♡ 点赞 <span>153</span></button>
+              <button class="fav-btn" data-active="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="剧集" data-keywords="云端食堂 剧集 治愈 美食 职场">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1522336572468-97b06e8ef143?auto=format&fit=crop&w=800&q=80" alt="花生影院治愈剧集《云端食堂》的餐食与灯光场景" width="800" height="500" loading="lazy" decoding="async">
+            <span class="tag">剧集</span><span class="score">8.5</span>
+          </div>
+          <div class="card-body">
+            <h3>云端食堂</h3>
+            <p>一家开在写字楼顶层的深夜小馆，收留加班到很晚的人。每集一道菜、一个故事，适合下饭时间观看。</p>
+            <div class="card-meta"><span class="meta-pill">2026</span><span class="meta-pill">治愈</span><span class="meta-pill">全 16 集</span></div>
+            <div class="card-foot">
+              <button class="like-btn" data-count="199" data-liked="false">♡ 点赞 <span>199</span></button>
+              <button class="fav-btn" data-active="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="纪录片" data-keywords="旧书地图 纪录片 人文 城市 书店">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=80" alt="花生影院人文纪录片《旧书地图》的旧书店书架画面" width="800" height="500" loading="lazy" decoding="async">
+            <span class="tag">纪录片</span><span class="score">8.8</span>
+          </div>
+          <div class="card-body">
+            <h3>旧书地图</h3>
+            <p>走访八座城市的旧书店与旧书摊，记录纸张背后的流转轨迹。人文气息浓厚，适合慢慢看完。</p>
+            <div class="card-meta"><span class="meta-pill">2025</span><span class="meta-pill">人文</span><span class="meta-pill">4 集</span></div>
+            <div class="card-foot">
+              <button class="like-btn" data-count="167" data-liked="false">♡ 点赞 <span>167</span></button>
+              <button class="fav-btn" data-active="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="动画" data-keywords="纸片飞行 动画 冒险 儿童 手工">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470137237906-d8a4f71e1966?auto=format&fit=crop&w=800&q=80" alt="花生影院冒险动画《纸片飞行》的手工纸艺飞行概念画面" width="800" height="500" loading="lazy" decoding="async">
+            <span class="tag">动画</span><span class="score">8.1</span>
+          </div>
+          <div class="card-body">
+            <h3>纸片飞行</h3>
+            <p>一个爱折纸的小女孩发现自己的作品能在夜里起飞。色彩明快，冒险路线设计有趣，适合低龄观众。</p>
+            <div class="card-meta"><span class="meta-pill">2026</span><span class="meta-pill">冒险</span><span class="meta-pill">88 分钟</span></div>
+            <div class="card-foot">
+              <button class="like-btn" data-count="132" data-liked="false">♡ 点赞 <span>132</span></button>
+              <button class="fav-btn" data-active="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Why Us</span>
+        <h2>花生影院凭什么成为影迷的日常入口</h2>
+        <p>我们不生产影视作品，而是把「找片难、信息乱、口碑真假难辨」这三件麻烦事处理掉。花生影院的价值来自清晰的分类体系、可追溯的评分来源和持续更新的片单维护。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="ico-circle" aria-hidden="true">01</div>
+          <h3>结构化条目库</h3>
+          <p>每一部作品都按年份、类型、片长、主创与简介分字段归档，方便检索，也方便做横向比较。</p>
+        </div>
+        <div class="feature">
+          <div class="ico-circle" aria-hidden="true">02</div>
+          <h3>口碑来源透明</h3>
+          <p>花生影院的评分同时标注数据来源与更新时间，避免把不同口径的数字混在一起造成误读。</p>
+        </div>
+        <div class="feature">
+          <div class="ico-circle" aria-hidden="true">03</div>
+          <h3>场景化推荐</h3>
+          <p>按「周末独自看」「家庭共赏」「通勤碎片时间」等场景给出片单，让选择更贴近实际观看条件。</p>
+        </div>
+        <div class="feature">
+          <div class="ico-circle" aria-hidden="true">04</div>
+          <h3>每日热榜更新</h3>
+          <p>热榜每 24 小时刷新一次，同时保留历史快照，便于观察一部作品在观众讨论中的走势变化。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide">
+    <div class="wrap split">
+      <div>
+        <span class="kicker">Viewing Guide</span>
+        <h2>在花生影院找到合适作品的四步方法</h2>
+        <p>面对越积越多的片单，很多人最后反而什么都没看。花生影院建议把选择过程拆成四步，把「想看什么」和「什么时候看」这两件事分开判断，效率会高很多。</p>
+        <ul>
+          <li><strong>第一步，定场景。</strong>先确认你手上有多长时间：90 分钟适合单部电影，20 分钟适合纪录片单集，碎片时间则更适合短剧集。</li>
+          <li><strong>第二步，定情绪。</strong>想要被安抚就选治愈类，想要被调动就选悬疑或犯罪题材，想放空就选自然纪录片。</li>
+          <li><strong>第三步，查条目。</strong>在花生影院查看片长、年份与类型标签，先排除时长明显不合的作品。</li>
+          <li><strong>第四步，看口碑区间。</strong>评分只做区间参考，同时读两条不同观点的短评，避免被单一评价带偏。</li>
+        </ul>
+        <div class="quote-box">小提示：把被你收藏的条目按「这周看」和「以后看」分成两组，比一张长长的待看清单更容易真正开始观看。</div>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=900&q=80" alt="花生影院观影指南中坐在客厅沙发上观看影片的场景" width="900" height="720" loading="lazy" decoding="async">
+      </figure>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Daily Brief</span>
+        <h2>花生影院影讯速递：榜单与片单动态</h2>
+        <p>以下为花生影院近期整理的影视资讯摘要，涵盖榜单变化、类型偏好与片单调整。内容持续更新，供你在选片前快速掌握节奏。</p>
+      </div>
+      <div class="timeline">
+        <div class="news-item">
+          <div class="news-date">12 月 03 日</div>
+          <div>
+            <h3>自然纪录片热度回升，长片时长成为新变量</h3>
+            <p>近一周花生影院纪录片分类的收藏量环比增加约两成，尤其是单集时长在 40 分钟以上的系列条目更受欢迎。观众反馈集中在「信息密度」与「画面耐看度」两个维度，长片时长的条目开始被更多人重新纳入片单。</p>
+          </div>
+        </div>
+        <div class="news-item">
+          <div class="news-date">12 月 02 日</div>
+          <div>
+            <h3>治愈系剧集形成稳定观看习惯，每周追更人数上升</h3>
+            <p>都市与职场题材的治愈系剧集在花生影院维持了较长的生命周期，单集 40 分钟左右的节奏被认为最适合晚间观看。相关条目的短评中，「下饭」与「解压」两个关键词出现频率明显提高。</p>
+          </div>
+        </div>
+        <div class="news-item">
+          <div class="news-date">12 月 01 日</div>
+          <div>
+            <h3>悬疑题材进入口碑分化期，长评参考价值提升</h3>
+            <p>本月多部悬疑电影上线后，评分区间拉得很开。花生影院建议在此类型挑选时优先阅读长评，重点关注「线索回收是否合理」与「结局是否自洽」两点，这两项往往能解释分差的主要来源。</p>
+          </div>
+        </div>
+        <div class="news-item">
+          <div class="news-date">11 月 30 日</div>
+          <div>
+            <h3>动画作品的家庭共赏需求增长，亲子片单更新</h3>
+            <p>周末时段，动画分类的收藏行为明显集中。花生影院据此更新了亲子共赏片单，补充了时长在 90 分钟以内、画面风格温和的作品，并在条目页标注了适合年龄段建议。</p>
+          </div>
+        </div>
+        <div class="news-item">
+          <div class="news-date">11 月 28 日</div>
+          <div>
+            <h3>花生影院片单结构优化，新增场景标签</h3>
+            <p>本次调整在原有类型标签之外加入了场景标签，包括「独自观看」「家庭共赏」「通勤碎片」，用户可在筛选栏直接按使用场景缩小范围，减少反复翻找的时间成本。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于花生影院的常见问题</h2>
+        <p>以下问题来自用户咨询的高频内容，覆盖片单机制、评分口径、收藏同步与更新节奏等方面。</p>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>花生影院的内容是如何整理的？</summary>
+          <p>花生影院的内容由编辑团队结合公开的影片资料与观众口碑汇总而成，每一条目都包含年份、类型、片长与简介等基础字段，并在页面标注最近一次更新日期，方便判断信息新鲜度。</p>
+        </details>
+        <details>
+          <summary>评分和榜单的数据口径是否统一？</summary>
+          <p>口径统一。花生影院在页面中只展示同一评分体系下的结果，不同来源的数字不会混排。热榜则基于近 24 小时的收藏与讨论热度计算，并保留历史快照供对比。</p>
+        </details>
+        <details>
+          <summary>收藏和点赞的数据会保留吗？</summary>
+          <p>当前页面中的点赞与收藏为本地状态，会随浏览会话保留，用于记录你的偏好。若需要跨设备同步，可通过页面底部的联系方式反馈，我们会评估后续支持方式。</p>
+        </details>
+        <details>
+          <summary>片单多久更新一次？</summary>
+          <p>热榜每 24 小时刷新，场景化片单每周例行检查一次。当有作品下架或信息变更时，相关条目会在一周内完成修正并在更新日志中体现。</p>
+        </details>
+        <details>
+          <summary>可以投稿推荐作品吗？</summary>
+          <p>可以。花生影院长期接收读者推荐与纠错反馈，点击页面底部的「投稿入口」即可提交片名、推荐理由与纠错说明，编辑会在核对后决定是否纳入片单。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>把花生影院设为你的日常选片入口</h2>
+          <p>每周接收一次精选片单摘要，只保留真正值得点开的条目，不打扰、不刷屏。你也可以直接订阅页面链接，随时回看本期推荐。</p>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap;">
+          <button class="btn btn-ghost" id="copyLinkBtn">复制本页链接</button>
+          <button class="btn btn-primary" id="joinBtn" style="background:#fff;color:var(--brand-dark);box-shadow:none;">投稿入口</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="logo-mark" aria-hidden="true">花</span>花生影院</div>
+        <p>花生影院是面向影迷的影视内容整理与口碑点评平台，提供高清片单、观影指南与每日影讯，帮助观众更高效地找到适合自己的作品。页面信息持续更新，欢迎反馈纠错。</p>
+      </div>
+      <div>
+        <h3>浏览</h3>
+        <ul>
+          <li><a href="#films">片单推荐</a></li>
+          <li><a href="#features">平台特色</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#news">影讯速递</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>类型导航</h3>
+        <ul>
+          <li><a href="#films">电影条目</a></li>
+          <li><a href="#films">剧集条目</a></li>
+          <li><a href="#films">纪录片</a></li>
+          <li><a href="#films">动画作品</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">投稿入口</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 花生影院 · 影视资讯与片单整理</span>
+      <span>更新时间：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="joinTitle">
+  <div class="modal-card">
+    <h3 id="joinTitle">向花生影院投稿推荐</h3>
+    <p>填写你想推荐的作品名称与推荐理由，编辑会在核对后决定是否纳入片单。</p>
+    <label class="sr-only" for="joinName">推荐片名</label>
+    <input id="joinName" type="text" placeholder="推荐片名，例如：山脊之上">
+    <label class="sr-only" for="joinReason">推荐理由</label>
+    <textarea id="joinReason" rows="4" placeholder="简单说明推荐理由，以及适合什么时间观看"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="joinCancel">取消</button>
+      <button class="btn btn-primary" id="joinSubmit">提交推荐</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "花生影院",
+  "url": "https://www.huasheng-yingyuan.example/",
+  "description": "花生影院是面向影迷的在线观影资源推荐平台，整理高分电影、热播剧集、纪录片与动画片单，提供筛选、点评与每日更新资讯。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.huasheng-yingyuan.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "花生影院的内容是如何整理的？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "花生影院的内容由编辑团队结合公开影片资料与观众口碑汇总而成，每一条目包含年份、类型、片长与简介等字段，并标注最近更新日期。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "花生影院的评分和榜单数据口径是否统一？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "统一。页面只展示同一评分体系下的结果，热榜基于近24小时收藏与讨论热度计算并保留历史快照。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "花生影院的片单多久更新一次？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "热榜每24小时刷新，场景化片单每周例行检查一次，信息变更会在更新日志中体现。"
+      }
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('filmSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#filmGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilters(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var type = card.getAttribute('data-type') || '';
+      var kw = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent.toLowerCase();
+      var matchType = (currentFilter === 'all') || (type === currentFilter);
+      var matchText = !q || kw.indexOf(q) !== -1;
+      var show = matchType && matchText;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  searchInput.addEventListener('input', applyFilters);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilters();
+    });
+  });
+
+  /* 点赞状态切换 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.getAttribute('data-liked') === 'true';
+      var count = parseInt(btn.getAttribute('data-count'), 10);
+      count = liked ? count - 1 : count + 1;
+      btn.setAttribute('data-count', String(count));
+      btn.setAttribute('data-liked', liked ? 'false' : 'true');
+      btn.innerHTML = (liked ? '♡ ' : '♥ ') + '点赞 <span>' + count + '</span>';
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.getAttribute('data-active') === 'true';
+      btn.setAttribute('data-active', active ? 'false' : 'true');
+      btn.textContent = active ? '☆ 收藏' : '★ 已收藏';
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('花生影院本页链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动收藏本页');
+      });
+    } else {
+      showToast('复制失败，请手动收藏本页');
+    }
+  });
+
+  /* 投稿弹窗 */
+  var modal = document.getElementById('joinModal');
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    modal.classList.add('show');
+    document.getElementById('joinName').focus();
+  });
+  document.getElementById('joinCancel').addEventListener('click', function(){
+    modal.classList.remove('show');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal){ modal.classList.remove('show'); }
+  });
+  document.getElementById('joinSubmit').addEventListener('click', function(){
+    var name = document.getElementById('joinName').value.trim();
+    if(!name){
+      showToast('请先填写推荐片名');
+      return;
+    }
+    modal.classList.remove('show');
+    document.getElementById('joinName').value = '';
+    document.getElementById('joinReason').value = '';
+    showToast('推荐已提交，感谢你为花生影院补充片单');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ modal.classList.remove('show'); }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = ['films','features','guide','news','faq','join'];
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-link'));
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + entry.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) obs.observe(el);
+    });
+  }
+})();
+</script>
+</body>
+</html>
